@@ -9,6 +9,7 @@ dependencies = [
 
 [tool.pytest.ini_options]
 addopts = "--cov=. --cov-report=term-missing"
+DJANGO_SETTINGS_MODULE = "mysite.settings"
 
 [tool.ruff]
 line-length = 88
@@ -22,5 +23,6 @@ dev = [
     "pre-commit>=4.5.1",
     "pytest>=9.0.3",
     "pytest-cov>=7.1.0",
+    "pytest-django>=4.12.0",
     "ruff>=0.15.10",
 ]
